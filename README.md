@@ -65,3 +65,31 @@ Limitations
 Salary statistics are calculated using available values only. The average minimum and maximum salary figures are based on different sample sizes.
 
 The dataset does not contain a separate salary currency field. Therefore, the currency of all salary values cannot be independently confirmed from the available columns.
+
+2. Regional and Employer Analysis
+
+Objective
+
+Identify the regions and employers with the highest number of job vacancies by counting vacancies for each region and employer.
+
+Key Findings
+
+Regional Distribution
+
+- Moscow ranks first with 1,247 vacancies.
+- Saint Petersburg ranks second with 181 vacancies.
+- Yekaterinburg ranks third with 51 vacancies.
+- Moscow has significantly more vacancies than any other region in the dataset.
+
+Employer Distribution
+
+- Sber ranks first with 243 vacancies.
+- Wildberries ranks second with 43 vacancies.
+- Ozon ranks third with 34 vacancies.
+- Sber has the highest number of vacancies among the analyzed employers.
+
+Limitations
+
+- The analysis is based only on the vacancies available in the provided dataset (1,801 records).
+- Only the top 10 regions and top 10 employers are displayed; the remaining entries are not included in the ranking.
+- Vacancy counts represent records in the dataset and should not be interpreted as the total number of job openings across the entire labor market.
