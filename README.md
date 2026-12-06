@@ -91,5 +91,5 @@ Employer Distribution
 Limitations
 
 - The analysis is based only on the vacancies available in the provided dataset (1,801 records).
-- Only the top 10 regions and top 10 employers are displayed; the remaining entries are not included in the ranking.
+- Only the top 10 regions and top 10 employers are returned by the queries; other regions and employers are not displayed.
 - Vacancy counts represent records in the dataset and should not be interpreted as the total number of job openings across the entire labor market.
